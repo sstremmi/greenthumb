@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>࣪ 𝅄 GREEN THUMB ۪ ݁ ── ᰍ</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- NAV -->
+    <div class="nav">
+        <div class="nav-inner">
+            <div class="menu">
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#demo">Demo</a></li>
+                    <li><a href="#walk">Walkthrough</a></li>
+                    <li><a href="#enc">Encyclopedia</a></li>
+                </ul>
+            </div>
+
+            <button class="menu-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+    </div>
+
+    <!-- MAIN -->
+    <div id="main">
+        <div class="title">
+            <h1>GREEN THUMB</h1>
+        </div>
+        <div class="arrow" onclick="scrollToSection('about')">↓</div>
+    </div>
+
+    <!-- ABOUT -->
+    <div id="about">
+        <div class="text">
+            <p>
+                The goal of this project is to help those who do not have a green thumb learn how to properly care for different types of plants. A lot of people struggle with plant care because it can require a lot of research and time, and it is hard to find where to start. With this project people can get hands-on experience before fully committing to being a plant parent.
+            </p>
+            <br>
+            <p>The experience takes place in a cozy, small apartment where players can
+select from a variety of virtual plants to care for, learning practical plant care
+skills along the way. The apartment contains three placement zones based on
+light levels: the porch (high sunlight), windowsill (medium sunlight), and a
+corner (low light). A watering can and bag of fertilizer are placed within the environment
+to allow the user to engage with the plants through natural and intuitive
+
+interactions.</p>
+<br>
+<p>Players begin by accessing a menu that offers a range of plants to choose from. The plants will have
+their own individual difficulty level so that players can start with an easy to care for plant, or move
+on to a more challenging one. Once selected, the plant spawns in the virtual environment alongside a
+digital care card. These cards provide essential information, including ideal sunlight exposure,
+watering frequency, temperature needs, feeding schedule, and general care tips.</p>
+        </div>
+        <div class="arrow" onclick="scrollToSection('demo')">↓</div>
+    </div>
+
+    <!-- DEMO -->
+    <div id="demo">
+        <iframe
+            src="https://shapes.app/space/share/lrjb84fczromf5uwcw1nyxkfxvo0f1-rqka5khdbcwvk/-1/1"
+            title="Plant Project - BASIL"
+            frameborder="0"
+            allowfullscreen
+            mozallowfullscreen="true"
+            webkitallowfullscreen="true"
+            allow="fullscreen; clipboard-read; clipboard-write">
+        </iframe>
+        <div class="arrow" onclick="scrollToSection('walk')">↓</div>
+    </div>
+
+    <!-- WALKTHROUGH -->
+    <div id="walk">
+        <iframe
+            src="https://www.youtube.com/embed/_Xp6YZSC3w0?si=y3pM2dplcMP5M44P"
+            title="Green Thumb Walkthrough"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+        </iframe>
+        <div class="arrow" onclick="scrollToSection('enc')">↓</div>
+    </div>
+
+    <!-- ENCYCLOPEDIA -->
+    <div id="enc">
+        <div class="main">
+            <div class="encDesc">
+                <h2>Here is an encyclopedia of our in-game plants.</h2>
+            </div>
+            <div class="cards">
+                <img src="assets/barrelCactus.png" alt="Barrel cactus" class="card">
+                <img src="assets/basil.png" alt="Basil" class="card">
+                <img src="assets/cinnamonFern.png" alt="Cinnamon fern" class="card">
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
